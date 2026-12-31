@@ -49,15 +49,49 @@ Click **Download ZIP**.
 
 ---
 
+## Repository Structure
+
+| Folder | Description |
+| --- | --- |
+| [`Sem3/`](./Sem3/) | **Semester 3** – Operations & Supply Chain Management (5 subjects, organized into `DA/`, `Exam/`, `Midterm/`, `Notes/`, `Quiz/`) |
+| [`Sem2-zip/`](./Sem2-zip/) | **Semester 2** – Semester 2 study materials and weekly quizzes |
+| [`SummaryNotes/`](./SummaryNotes/) | Summary notes organized by semester (`1_Sem/`, `2_Sem/`) |
+| [`QuestionPaper/`](./QuestionPaper/) | Past question papers, DA, mid-term, CAT-1, and FAT practice questions |
+| [`Quiz_Answer/`](./Quiz_Answer/) | Quiz answers by subject (`Accounts`, `Comm`, `Economics`, `POM`, `Stat`) |
+| [`GeneratedQuiz/`](./GeneratedQuiz/) | Generated MCQ practice PDFs |
+| [`images/`](./images/) | Reference images and diagrams |
+
+---
+
+## Semester 3 – Operations & Supply Chain Management
+
+See [`Sem3/README.md`](./Sem3/README.md) for the full overview and exam timetable. Each subject folder follows a consistent layout:
+
+- `DA/` – DA question papers
+- `Exam/` – Exam Q&A guides, model papers, question banks, and professor important topics
+- `Midterm/` – Mid-term question papers
+- `Notes/` – Merged lecture notes and comprehensive summaries
+- `Quiz/` – All 12-week formatted quizzes
+
+Subjects included:
+1. [`LOGISTICS AND SUPPLY CHAIN MANAGEMENT`](./Sem3/LOGISTICS%20AND%20SUPPLY%20CHAIN%20MANAGEMENT/)
+2. [`MATERIALS MANAGEMENT`](./Sem3/MATERIALS%20MANAGEMENT/)
+3. [`PROJECT MANAGEMENT`](./Sem3/PROJECT%20MANAGEMENT/)
+4. [`QUALITY MANAGEMENT`](./Sem3/QUALITY%20MANAGEMENT/)
+5. [`SUPPLY CHAIN ANALYTICS`](./Sem3/SUPPLY%20CHAIN%20ANALYTICS/)
+
+---
+
 ## Credits
 
 Thanks to the contributors who shared these resources:
 
-- Sathish 
+- Sathish
 - Sarath
 - Victor
 - Sharmili
 - Karthickraja
+- Vignesh M
 
 ---
 
